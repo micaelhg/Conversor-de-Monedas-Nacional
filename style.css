@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #1f242a;
+  color: #f7f3ea;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+  width: min(780px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 28px 0 18px;
+  border-top: 2px solid #11414f;
+  border-bottom: 2px solid #11414f;
+  text-align: center;
+}
+
+header h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+}
+
+main {
+  width: min(1100px, calc(100% - 32px));
+  margin: 20px auto 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 26px;
+}
+
+.container {
+  width: min(380px, 100%);
+  padding: 28px 36px 32px;
+  border-radius: 6px;
+  background-color: #7d858e;
+  text-align: center;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+}
+
+.container h3 {
+  margin-bottom: 18px;
+  background-color: transparent;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.container p {
+  margin-bottom: 12px;
+  background-color: transparent;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+#inputCLP,
+#monedaSelect {
+  width: 100%;
+  height: 48px;
+  margin-bottom: 18px;
+  border: 1px solid #c9cfd5;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #4b5560;
+  font-size: 1rem;
+  text-align: center;
+}
+
+#inputCLP::placeholder {
+  color: #8d97a1;
+}
+
+#convertButton {
+  width: 100%;
+  height: 54px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2fc2e6;
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 700;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+
+
+
+.resultContainer {
+  margin-top: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 8px;
+  background-color: transparent;
+}
+
+.resultContainer h3,
+.resultContainer p {
+  margin: 0;
+  background-color: transparent;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+#result {
+  min-width: 80px;
+}
+
+.graficoContainer {
+  width: min(1080px, 100%);
+  min-height: 280px;
+  padding: 18px;
+  background-color: #ffffff;
+}
+
+#myChart {
+  width: 100% !important;
+  height: 100% !important;
+  background-color: #ffffff;
+}
+
+footer {
+  padding: 22px 16px 28px;
+  text-align: center;
+  color: #c8d0d6;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  header {
+    padding: 20px 0 14px;
+  }
+
+  .container {
+    padding: 24px 20px 28px;
+  }
+
+  .graficoContainer {
+    padding: 12px;
+    min-height: 220px;
+  }
+}
